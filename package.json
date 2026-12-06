@@ -1,0 +1,10 @@
+{
+  "name": "msh-relay-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Relais Gemini pour My Study Helper (clés côté serveur + quota par appareil)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
